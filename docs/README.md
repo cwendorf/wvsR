@@ -21,8 +21,8 @@ Cross-cultural comparisons require consistent survey measures and methods that a
 
 ### Resources
 
-- [Reference](./man/README.md): Documentation for all exported functions, including usage, arguments, return values, and examples.
-- [Articles](./vignettes/README.md): Examples demonstrating how to use the functions to explore the data.
+- [Reference](./reference/README.md): Documentation for all exported functions, including usage, arguments, return values, and examples.
+- [Articles](./articles/README.md): Examples demonstrating how to use the functions to explore the data.
 
 ### References
 
