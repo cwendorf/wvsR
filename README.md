@@ -8,7 +8,7 @@
 
 ### Overview
 
-`wvsR` is an estimation-focused R package for cross-cultural comparison using the EVS/WVS Joint Dataset. In addition to building cultural scores directly from survey items, the package prioritizes uncertainty-aware inference:
+`wvsR` is an estimation-focused R package for cross-cultural comparison using the EVS/WVS Joint Dataset (2022). In addition to building cultural scores directly from survey items, the package prioritizes uncertainty-aware inference:
 
 - Country profiles with confidence intervals
 - Between-country comparisons with mean differences and Cohen's d
