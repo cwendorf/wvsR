@@ -133,7 +133,7 @@ wvs_space(
 ) |> plot(highlight = c("US", "CA"))
 ```
 
-![](figures/distances-space-1.png)<!-- -->
+![Mapping Countries](figures/distances-space-1.png)<!-- -->
 
 It can also reduce a larger selected dimension space with PCA or MDS.
 
@@ -144,7 +144,7 @@ wvs_space(
 ) |> plot(highlight = c("US", "CA"))
 ```
 
-![](figures/distances-pca-1.png)<!-- -->
+![Mapping Countries](figures/distances-pca-1.png)<!-- -->
 
 ``` r
 wvs_space(
@@ -153,7 +153,7 @@ wvs_space(
 ) |> plot(highlight = c("US", "CA"))
 ```
 
-![](figures/distances-mds-1.png)<!-- -->
+![Mapping Countries](figures/distances-mds-1.png)<!-- -->
 
 ## Similar Countries
 

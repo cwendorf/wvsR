@@ -47,7 +47,7 @@ wvs_profile(
 ) |> plot()
 ```
 
-![](figures/estimation-profile1-1.png)<!-- -->
+![Country Profiles](figures/estimation-profile1-1.png)<!-- -->
 
 The same function can use specified dimensions instead.
 
@@ -58,7 +58,7 @@ wvs_profile(
 ) |> plot()
 ```
 
-![](figures/estimation-profile2-1.png)<!-- -->
+![Country Profiles](figures/estimation-profile2-1.png)<!-- -->
 
 ### Country Comparisons
 
@@ -105,7 +105,7 @@ wvs_compare(
 ) |> plot()
 ```
 
-![](figures/estimation-compare1-1.png)<!-- -->
+![Country Comparisons](figures/estimation-compare1-1.png)<!-- -->
 
 The same function can use specified dimensions instead.
 
@@ -116,7 +116,7 @@ wvs_compare(
 ) |> plot()
 ```
 
-![](figures/estimation-compare2-1.png)<!-- -->
+![Country Comparisons](figures/estimation-compare2-1.png)<!-- -->
 
 ### Country Differences
 
@@ -149,7 +149,7 @@ wvs_difference(
 ) |> plot()
 ```
 
-![](figures/estimation-difference1-1.png)<!-- -->
+![Country Differences](figures/estimation-difference1-1.png)<!-- -->
 
 The same function can use specified dimensions instead.
 
@@ -160,4 +160,4 @@ wvs_difference(
 ) |> plot()
 ```
 
-![](figures/estimation-difference2-1.png)<!-- -->
+![Country Differences](figures/estimation-difference2-1.png)<!-- -->

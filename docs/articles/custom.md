@@ -86,7 +86,7 @@ wvs_profile(
 ) |> plot()
 ```
 
-![](figures/custom-profile-1.png)<!-- -->
+![Use The Custom Set](figures/custom-profile-1.png)<!-- -->
 
 Compare two countries on the custom dimensions and plot their
 differences:
@@ -98,7 +98,7 @@ wvs_difference(
 ) |> plot()
 ```
 
-![](figures/custom-difference-1.png)<!-- -->
+![Use The Custom Set](figures/custom-difference-1.png)<!-- -->
 
 Project countries into the two-dimensional space defined by the selected
 custom dimensions and highlight the US and JP:
@@ -111,4 +111,4 @@ wvs_space(
 ) |> plot(highlight=c("US", "JP"))
 ```
 
-![](figures/custom-space-1.png)<!-- -->
+![Use The Custom Set](figures/custom-space-1.png)<!-- -->

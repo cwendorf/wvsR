@@ -44,7 +44,7 @@ wvs_profile(
 
 Follow with a plot call to visualize the results. Its default plot overlays respondent-level jittered scores. (The confidence intervals are not shown in the plot because they are often too small to see.)
 
-```{r, estimation-profile1}
+```{r, estimation-profile1, fig.alt="Country Profiles"}
 wvs_profile(
   "US",
   dimensions = dims_extended
@@ -53,7 +53,7 @@ wvs_profile(
 
 The same function can use specified dimensions instead.
 
-```{r, estimation-profile2}
+```{r, estimation-profile2, fig.alt="Country Profiles"}
 wvs_profile(
   "US",
   select = c("Tradition", "Survival")
@@ -73,7 +73,7 @@ wvs_compare(
 
 Follow with a plot call to visualize the results. Its default plot overlays respondent-level jittered scores. (The confidence intervals are not shown in the plot because they are often too small to see.)
 
-```{r, estimation-compare1}
+```{r, estimation-compare1, fig.alt="Country Comparisons"}
 wvs_compare(
   countries = c("US", "CA"),
   dimensions = dims_extended
@@ -82,7 +82,7 @@ wvs_compare(
 
 The same function can use specified dimensions instead.
 
-```{r, estimation-compare2}
+```{r, estimation-compare2, fig.alt="Country Comparisons"}
 wvs_compare(
   countries = c("US", "CA"),
   select = c("Tradition", "Survival")
@@ -103,7 +103,7 @@ wvs_difference(
 
 Follow with a plot call to visualize the results. Its default plot adds confidence intervals to the mean difference.
 
-```{r, estimation-difference1}
+```{r, estimation-difference1, fig.alt="Country Differences"}
 wvs_difference(
   countries = c("US", "CA"),
   dimensions = dims_extended
@@ -112,7 +112,7 @@ wvs_difference(
 
 The same function can use specified dimensions instead.
 
-```{r, estimation-difference2}
+```{r, estimation-difference2, fig.alt="Country Differences"}
 wvs_difference(
   countries = c("US", "CA"),
   select = c("Tradition", "Survival")
