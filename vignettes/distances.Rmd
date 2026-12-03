@@ -45,7 +45,7 @@ wvs_space(
 
 Follow with a plot call to visualize the results. It can highlight specific countries.
 
-```{r, distances-space, fig.alt="Mapping Countries"}
+```{r, distances-space}
 wvs_space(
   method = "dimensions",
   select = c("Tradition", "Survival")
@@ -54,14 +54,14 @@ wvs_space(
 
 It can also reduce a larger selected dimension space with PCA or MDS.
 
-```{r, distances-pca, fig.alt="Mapping Countries"}
+```{r, distances-pca}
 wvs_space(
   method = "pca",
   dimensions = dims_main
 ) |> plot(highlight = c("US", "CA"))
 ```
 
-```{r, distances-mds, fig.alt="Mapping Countries"}
+```{r, distances-mds}
 wvs_space(
   method = "mds",
   dimensions = dims_all

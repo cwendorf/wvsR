@@ -68,7 +68,7 @@ wvs_items(
 
 Profile a single country using the custom dimensions and plot the result:
 
-```{r, custom-profile, fig.alt="Use The Custom Set"}
+```{r, custom-profile}
 wvs_profile(
   "JP", 
   dimensions = dims_custom
@@ -77,7 +77,7 @@ wvs_profile(
 
 Compare two countries on the custom dimensions and plot their differences:
 
-```{r, custom-difference, fig.alt="Use The Custom Set"}
+```{r, custom-difference}
 wvs_difference(
   countries = c("JP", "US"), 
   dimensions = dims_custom
@@ -86,7 +86,7 @@ wvs_difference(
 
 Project countries into the two-dimensional space defined by the selected custom dimensions and highlight the US and JP:
 
-```{r, custom-space, fig.alt="Use The Custom Set"}
+```{r, custom-space}
 wvs_space(
   method="dimensions", 
   dimensions = dims_custom, 
