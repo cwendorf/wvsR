@@ -11,6 +11,8 @@
 - Cultural-neighbor search and clustering
 - Two-dimensional cultural maps (original dimensions, PCA, or MDS)
 
+![Value Map](./articles/figures/distances-space-1.png)
+
 ### Installation
 
 This package is not currently available on CRAN. It can be installed directly from GitHub:
