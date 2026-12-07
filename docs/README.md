@@ -13,21 +13,12 @@
 
 ![Value Map](./articles/figures/distances-space-1.png)
 
-### Installation
+### Usage
 
-This package is not currently available on CRAN. It can be installed directly from GitHub:
+This package includes the following documentation:
 
-```r
-if (!requireNamespace("remotes", quietly = TRUE)) install.packages("remotes")
-remotes::install_github("cwendorf/wvsR")
-library(wvsR)
-```
-
-If you prefer not to install the package, you can load the current functions directly:
-
-```r
-source("https://raw.githubusercontent.com/cwendorf/wvsR/main/source-wvsR.R")
-```
+- [Reference](./reference/README.md): Documentation for all exported functions, including usage, arguments, return values, and examples.
+- [Articles](./articles/README.md): Examples demonstrating how to use the functions to explore the data.
 
 ### Citation
 

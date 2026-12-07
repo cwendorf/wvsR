@@ -37,7 +37,6 @@ source("https://raw.githubusercontent.com/cwendorf/wvsR/main/source-wvsR.R")
 
 This package includes the following documentation:
 
-- [Introduction](./docs/README.md): A quick overview and summary of the package.
 - [Reference](./docs/reference/README.md): Documentation for all exported functions, including usage, arguments, return values, and examples.
 - [Articles](./docs/articles/README.md): Examples demonstrating how to use the functions to explore the data.
 
